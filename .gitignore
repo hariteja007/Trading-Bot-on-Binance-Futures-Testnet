@@ -1,0 +1,36 @@
+# Virtual environment
+env/
+venv/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Environment / secrets — NEVER commit real API keys
+.env
+.env.local
+.env.production
+.env.*.local
+# .env.example is safe to commit — it's a template with no real keys
+
+# Logs (keep the logs/ directory but not the log files for cleanliness)
+# Comment out if you want to include sample log files for submission
+# logs/*.log
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
